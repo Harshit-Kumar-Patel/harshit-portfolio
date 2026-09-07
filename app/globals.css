@@ -5,7 +5,11 @@
 @layer base {
   :root {
     color-scheme: light;
-    --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .dark {
+    color-scheme: dark;
   }
 
   * {
@@ -14,26 +18,76 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 6rem;
+    scroll-padding-top: 5rem;
   }
 
+  /* Default Light Mode Body */
   body {
     margin: 0;
     min-height: 100vh;
     font-family: var(--font-sans), sans-serif;
-    background:
-      radial-gradient(circle at top left, rgba(37, 99, 235, 0.05), transparent 32%),
-      radial-gradient(circle at top right, rgba(56, 189, 248, 0.04), transparent 30%),
-      linear-gradient(180deg, #ffffff 0%, #fafbfb 50%, #ffffff 100%);
+    color: #090d16;
+    background-color: #ffffff;
+    background-image: 
+      radial-gradient(ellipse 70% 40% at 50% -10%, rgba(99, 102, 241, 0.05), transparent),
+      radial-gradient(ellipse 50% 30% at 85% 20%, rgba(56, 189, 248, 0.04), transparent),
+      linear-gradient(to bottom, #ffffff 0%, #fafbfb 50%, #ffffff 100%);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  /* Dark Mode Body */
+  .dark body,
+  body.dark,
+  .dark {
+    color: #f1f5f9;
+    background-color: #060911;
+    background-image: 
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99, 102, 241, 0.15), transparent),
+      radial-gradient(ellipse 60% 40% at 80% 30%, rgba(56, 189, 248, 0.08), transparent),
+      linear-gradient(to bottom, #060911 0%, #080d1a 50%, #060911 100%);
   }
 
   section {
-    scroll-margin-top: 6rem;
+    scroll-margin-top: 5rem;
   }
 
   ::selection {
-    background: rgba(15, 118, 110, 0.16);
-    color: #0f172a;
+    background: rgba(56, 189, 248, 0.3);
+    color: #090d16;
+  }
+
+  .dark ::selection {
+    background: rgba(56, 189, 248, 0.3);
+    color: #ffffff;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
   }
 
   a,
@@ -41,79 +95,90 @@
   input,
   textarea {
     transition:
-      color 180ms ease,
-      border-color 180ms ease,
-      background-color 180ms ease,
-      box-shadow 180ms ease,
-      transform 180ms ease,
-      opacity 180ms ease;
+      color 150ms ease,
+      border-color 150ms ease,
+      background-color 150ms ease,
+      box-shadow 150ms ease,
+      transform 150ms ease,
+      opacity 150ms ease;
   }
 
   a:focus-visible,
-  button:focus-visible,
-  input:focus-visible,
-  textarea:focus-visible {
-    outline: 2px solid rgba(15, 118, 110, 0.4);
+  button:focus-visible {
+    outline: 2px solid #38bdf8;
     outline-offset: 2px;
   }
 }
 
 @layer components {
   .page-shell {
-    @apply mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8;
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
   }
 
   .section-shell {
-    @apply relative py-20 sm:py-24 lg:py-28;
+    @apply relative py-16 sm:py-24;
   }
 
-  .eyebrow {
-    @apply inline-flex items-center rounded-full border border-slate-200 bg-white/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-accent shadow-sm;
+  /* Surface Cards */
+  .os-card {
+    @apply rounded-xl sm:rounded-2xl border border-slate-200/90 bg-white/90 p-6 shadow-soft backdrop-blur-md transition-all duration-200 dark:border-slate-800/80 dark:bg-os-surface/80 dark:shadow-soft;
   }
 
-  .section-title {
-    @apply text-3xl font-semibold tracking-[-0.04em] text-slate-950 sm:text-4xl lg:text-5xl;
+  .os-card-hover {
+    @apply os-card hover:border-cyan-500/40 hover:shadow-cyanGlow hover:-translate-y-0.5;
   }
 
-  .section-copy {
-    @apply max-w-2xl text-base leading-8 text-slate-600 sm:text-lg;
+  /* Linear Keycap Badge */
+  .kbd-badge {
+    @apply inline-flex items-center gap-1 font-mono text-[10px] font-bold text-slate-600 bg-slate-100 border border-slate-200 px-1.5 py-0.5 rounded shadow-subtle select-none dark:text-slate-400 dark:bg-slate-800/80 dark:border-slate-700;
   }
 
-  .surface-card {
-    @apply rounded-[28px] border border-slate-200/80 bg-white/85 shadow-soft backdrop-blur;
+  /* System Telemetry Badges */
+  .os-pill {
+    @apply inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold text-slate-700 bg-slate-100 px-3 py-1 rounded-full border border-slate-200 backdrop-blur-sm dark:text-slate-300 dark:bg-slate-900/90 dark:border-slate-800;
   }
 
-  .surface-card-strong {
-    @apply rounded-[32px] border border-slate-200 bg-white shadow-soft;
+  .os-pill-cyan {
+    @apply inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold text-cyan-800 bg-cyan-50 px-3 py-1 rounded-full border border-cyan-200 backdrop-blur-sm dark:text-cyan-400 dark:bg-cyan-950/40 dark:border-cyan-500/30 dark:shadow-cyanGlow;
   }
 
-  .ghost-panel {
-    @apply rounded-[24px] border border-white/70 bg-white/55 shadow-[0_14px_40px_rgba(15,23,42,0.06)] backdrop-blur;
+  .os-pill-emerald {
+    @apply inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold text-emerald-800 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 backdrop-blur-sm dark:text-emerald-400 dark:bg-emerald-950/40 dark:border-emerald-500/30;
   }
 
-  .button-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 text-sm font-semibold text-white shadow-[0_12px_30px_rgba(15,118,110,0.24)] hover:-translate-y-0.5 hover:bg-accent-deep;
+  /* Action Buttons */
+  .btn-os-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-slate-950 px-5 py-2.5 font-mono text-xs sm:text-sm font-bold text-white shadow-soft hover:bg-slate-800 hover:shadow-lift hover:-translate-y-0.5 active:translate-y-0 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200;
   }
 
-  .button-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:-translate-y-0.5 hover:border-slate-400 hover:bg-slate-50;
+  .btn-os-cyan {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-cyan-600 px-5 py-2.5 font-mono text-xs sm:text-sm font-bold text-white shadow-subtle hover:bg-cyan-500 hover:-translate-y-0.5 active:translate-y-0 dark:bg-cyan-500 dark:text-slate-950 dark:shadow-cyanGlow dark:hover:bg-cyan-400;
   }
 
-  .pill-tag {
-    @apply inline-flex items-center rounded-full border border-accent/10 bg-accent-soft px-3 py-1 text-xs font-medium text-accent-deep;
+  .btn-os-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-5 py-2.5 font-mono text-xs sm:text-sm font-semibold text-slate-800 shadow-subtle hover:border-slate-300 hover:bg-slate-50 hover:-translate-y-0.5 active:translate-y-0 dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:border-slate-700 dark:hover:bg-slate-800/90;
   }
 
-  .grid-lines {
-    background-image: theme(backgroundImage.hero-grid);
-    background-size: 34px 34px;
+  /* Grid Pattern */
+  .grid-pattern {
+    background-size: 32px 32px;
+    background-image: 
+      linear-gradient(to right, rgba(148, 163, 184, 0.09) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.09) 1px, transparent 1px);
+  }
+
+  .dark .grid-pattern {
+    background-image: 
+      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   }
 
   .reveal {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(16px);
     transition:
-      opacity 900ms cubic-bezier(0.16, 1, 0.3, 1),
-      transform 900ms cubic-bezier(0.16, 1, 0.3, 1);
+      opacity 600ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   .reveal.is-visible {

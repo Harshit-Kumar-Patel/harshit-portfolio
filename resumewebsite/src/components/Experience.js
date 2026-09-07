@@ -10,16 +10,16 @@ const Experience = () => {
 
   const experiences = [
     {
-      title: "Founder",
-      company: "Nakshatraa.online",
-      url: "https://www.nakshatraa.online/",
+      title: "Product Management Intern",
+      company: "Dutient.ai",
       location: "Remote",
-      period: "Jul 2026 – Present",
+      period: "Aug 2026 – Present",
       responsibilities: [
-        "Founded and launched an AI-powered consultation platform offering astrology, relationship, and life-guidance services, taking it from concept to a live, customer-facing product.",
-        "Ran customer discovery interviews to validate demand and shape the service offering and pricing.",
-        "Designed the full customer journey, including onboarding, booking, consultation flow, payments, and retention.",
-        "Own the product roadmap end to end: prioritize features based on customer feedback, and drive SEO and organic growth strategy."
+        "Supporting product discovery, requirements definition, and execution across cross-functional teams.",
+        "Contributing to PRDs, user stories, acceptance criteria, and feature briefs for product initiatives.",
+        "Supporting user research, usability testing, competitive analysis, and identification of product opportunities.",
+        "Assisting with backlog prioritization, sprint planning, and roadmap tracking to support product delivery.",
+        "Working across product strategy, GTM planning, customer discovery, product analytics, and feature adoption initiatives."
       ]
     },
     {

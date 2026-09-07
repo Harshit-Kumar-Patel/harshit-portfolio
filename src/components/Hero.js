@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 import { FiArrowRight, FiEye, FiGithub, FiLinkedin } from 'react-icons/fi';
 
 const highlights = [
-  { label: 'Focus', value: 'Product discovery, AI product development, and founder-led execution' },
-  { label: 'Current lane', value: 'Founding and operating Nakshatraa.online, built on AI-driven consultation' },
+  { label: 'Focus', value: 'Product discovery, AI product development, and execution-driven PM' },
+  { label: 'Current lane', value: 'Product Management Intern at Dutient.ai, driving PRDs and agile sprints' },
   { label: 'Strength', value: 'Turning customer discovery, feedback, and research into live product roadmaps' },
 ];
 

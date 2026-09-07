@@ -1,15 +1,17 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Harshit Kumar Patel | Associate Product Manager",
+  title: "Harshit Kumar Patel | Associate Product Manager & Product OS",
   description:
-    "A polished one-page product portfolio for Harshit Kumar Patel, showcasing case studies, product thinking, experience, and recruiter-friendly PM storytelling."
+    "Product OS portfolio for Harshit Kumar Patel, showcasing AI product execution, case studies, PRD specifications, and product strategy."
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className="bg-canvas text-ink antialiased">{children}</body>
+    <html lang="en" suppressHydrationWarning>
+      <body className="antialiased selection:bg-cyan-500/20 selection:text-cyan-900 dark:selection:text-cyan-200">
+        {children}
+      </body>
     </html>
   );
 }

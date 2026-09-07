@@ -1,87 +1,160 @@
 "use client";
 
-import { FiDownload, FiMail } from "react-icons/fi";
+import { useState } from "react";
+import { 
+  FiMail, 
+  FiPhone, 
+  FiDownload, 
+  FiArrowUpRight, 
+  FiLinkedin, 
+  FiGithub, 
+  FiTerminal, 
+  FiCheck,
+  FiCopy
+} from "react-icons/fi";
 import { contactLinks } from "../data/site-content";
 import Reveal from "./ui/reveal";
 
 export default function ContactSection() {
+  const [copiedPhone, setCopiedPhone] = useState(false);
+
   const handleEmailClick = () => {
-    const subject = "Portfolio inquiry";
-    const body = "Hi Harshit,\n\nI visited your portfolio and would love to connect.";
+    const subject = "Product Manager Opportunity / Inquiry";
+    const body = "Hi Harshit,\n\nI reviewed your portfolio and would like to connect regarding product management opportunities.\n\nBest regards,";
     window.location.href = `mailto:work.harshitpatel@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
+  const handleCopyPhone = () => {
+    navigator.clipboard.writeText("+916386226495");
+    setCopiedPhone(true);
+    setTimeout(() => setCopiedPhone(false), 2000);
+  };
+
   return (
-    <section id="contact" className="pb-16 pt-8">
+    <section id="contact" className="section-shell bg-slate-50/70 dark:bg-os-surface/60 font-mono transition-colors">
       <div className="page-shell">
-        {/* Banner: Want the full picture? */}
-        <Reveal>
-          <div className="rounded-[32px] border border-accent/15 bg-accent-soft p-8 sm:p-10 mb-16 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div className="max-w-xl text-center md:text-left">
-              <h3 className="text-2xl font-black tracking-[-0.03em] text-slate-950">
-                Want the full picture?
-              </h3>
-              <p className="mt-2 text-base text-slate-600 leading-relaxed">
-                Get a detailed look at my experience, skills, and projects by downloading my complete resume.
-              </p>
-            </div>
-            <a 
-              href="/resume.pdf" 
-              download
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-slate-950 px-8 py-4 text-base font-semibold text-white shadow-soft transition-transform hover:-translate-y-0.5 hover:bg-slate-800 shrink-0"
-            >
-              Download Resume (PDF)
-              <FiDownload className="h-5 w-5" />
-            </a>
-          </div>
-        </Reveal>
-
-        {/* Footer Contact Callout */}
-        <div className="border-t border-slate-100 pt-16 flex flex-col items-center text-center max-w-2xl mx-auto">
+        <div className="max-w-4xl mx-auto">
+          
+          {/* Terminal Contact Card */}
           <Reveal>
-            <span className="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-accent">
-              Contact
-            </span>
-            <h2 className="mt-4 text-4xl sm:text-6xl font-black tracking-[-0.05em] text-slate-950 leading-tight">
-              Let&apos;s build something together.
-            </h2>
-            <p className="mt-4 text-base sm:text-lg leading-relaxed text-slate-600">
-              If you have a role that matches my skills or want to talk about products, feel free to reach out.
-            </p>
-          </Reveal>
+            <div className="rounded-2xl border border-slate-200/90 bg-white p-8 sm:p-12 shadow-soft relative overflow-hidden text-center dark:border-slate-800 dark:bg-slate-950 dark:shadow-2xl">
+              
+              <span className="os-pill-cyan">
+                <FiTerminal className="h-3 w-3" />
+                INITIATE DIRECT CONNECTION
+              </span>
 
-          <Reveal delay={150}>
-            <button 
-              onClick={handleEmailClick}
-              className="mt-8 inline-flex items-center justify-center gap-2 rounded-full bg-slate-950 px-8 py-4 text-base font-semibold text-white shadow-soft transition-transform hover:-translate-y-0.5 hover:bg-slate-800"
-            >
-              Send email
-              <FiMail className="h-5 w-5" />
-            </button>
-          </Reveal>
+              <h2 className="mt-4 text-3xl sm:text-4xl font-black tracking-tight text-slate-950 dark:text-white">
+                Let&apos;s Build High-Impact Products.
+              </h2>
 
-          <Reveal delay={300}>
-            <div className="mt-12 flex flex-wrap justify-center gap-6 text-sm font-medium text-slate-500">
-              <a href={contactLinks[0].href} className="hover:text-accent transition-colors">
-                Email
-              </a>
-              <span className="h-4 w-px bg-slate-200" />
-              <a href={contactLinks[1].href} target="_blank" rel="noreferrer" className="hover:text-accent transition-colors">
-                LinkedIn
-              </a>
-              <span className="h-4 w-px bg-slate-200" />
-              <a href={contactLinks[2].href} target="_blank" rel="noreferrer" className="hover:text-accent transition-colors">
-                GitHub
-              </a>
+              <p className="mt-3 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed max-w-xl mx-auto font-sans font-normal">
+                I am actively interviewing for <strong>Associate Product Manager &amp; PM roles</strong>. Whether you have an open position or wish to discuss AI product roadmaps, my phone and inbox are always open.
+              </p>
+
+              {/* Action Buttons */}
+              <div className="mt-8 flex flex-wrap justify-center gap-3">
+                <button
+                  type="button"
+                  onClick={handleEmailClick}
+                  className="btn-os-cyan"
+                >
+                  <FiMail className="h-4 w-4" />
+                  Send Direct Email
+                </button>
+
+                <a
+                  href="tel:+916386226495"
+                  className="btn-os-primary flex items-center gap-2"
+                >
+                  <FiPhone className="h-4 w-4 text-emerald-500" />
+                  Call +91 6386226495
+                </a>
+
+                <a
+                  href="/resume.pdf"
+                  download
+                  className="btn-os-secondary"
+                >
+                  <FiDownload className="h-4 w-4 text-slate-500" />
+                  Download Resume (PDF)
+                </a>
+              </div>
+
+              {/* Direct links and Phone Badge */}
+              <div className="mt-10 pt-6 border-t border-slate-200 dark:border-slate-800/80 flex flex-wrap justify-center items-center gap-6 text-xs text-slate-600 dark:text-slate-400">
+                
+                {/* Phone Call / Copy */}
+                <div className="inline-flex items-center gap-1.5">
+                  <FiPhone className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
+                  <a
+                    href="tel:+916386226495"
+                    className="font-bold text-slate-900 hover:text-cyan-600 dark:text-white dark:hover:text-cyan-400 transition-colors"
+                  >
+                    +91 6386226495
+                  </a>
+                  <button
+                    type="button"
+                    onClick={handleCopyPhone}
+                    className="ml-1 p-1 rounded hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-400 hover:text-slate-700 dark:hover:text-white transition-colors"
+                    title="Copy phone number"
+                  >
+                    {copiedPhone ? (
+                      <FiCheck className="h-3 w-3 text-emerald-500" />
+                    ) : (
+                      <FiCopy className="h-3 w-3" />
+                    )}
+                  </button>
+                </div>
+
+                <span className="hidden sm:inline text-slate-300 dark:text-slate-700">&bull;</span>
+
+                {/* Email */}
+                <a
+                  href="mailto:work.harshitpatel@gmail.com"
+                  className="inline-flex items-center gap-1.5 font-bold text-slate-900 hover:text-cyan-600 dark:text-cyan-400 dark:hover:text-white"
+                >
+                  <FiMail className="h-3.5 w-3.5" />
+                  work.harshitpatel@gmail.com
+                </a>
+
+                <span className="hidden sm:inline text-slate-300 dark:text-slate-700">&bull;</span>
+
+                {/* LinkedIn */}
+                <a
+                  href={contactLinks[2].href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-700 hover:text-cyan-600 dark:text-slate-300 dark:hover:text-cyan-400"
+                >
+                  <FiLinkedin className="h-3.5 w-3.5" />
+                  LinkedIn
+                  <FiArrowUpRight className="h-3 w-3 text-slate-400 dark:text-slate-500" />
+                </a>
+
+                <span className="hidden sm:inline text-slate-300 dark:text-slate-700">&bull;</span>
+
+                {/* GitHub */}
+                <a
+                  href={contactLinks[3].href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-slate-700 hover:text-cyan-600 dark:text-slate-300 dark:hover:text-cyan-400"
+                >
+                  <FiGithub className="h-3.5 w-3.5" />
+                  GitHub
+                  <FiArrowUpRight className="h-3 w-3 text-slate-400 dark:text-slate-500" />
+                </a>
+              </div>
             </div>
           </Reveal>
 
-          <Reveal delay={400}>
-            <div className="mt-16 text-xs text-slate-400 font-medium">
-              <p>© {new Date().getFullYear()} Harshit Kumar Patel. All rights reserved.</p>
-              <p className="mt-1">Chennai, India</p>
-            </div>
-          </Reveal>
+          {/* Footer Metadata */}
+          <div className="mt-12 text-center text-xs text-slate-400 dark:text-slate-600 space-y-1">
+            <p>&copy; {new Date().getFullYear()} Harshit Kumar Patel &bull; Product OS v2.4.0</p>
+            <p>Chennai, India &bull; Direct: +91 6386226495 &bull; Open to Remote &amp; Global Relocation</p>
+          </div>
+
         </div>
       </div>
     </section>
