@@ -117,7 +117,7 @@ export const caseStudies = [
     summary:
       "Built and launched a roadmap platform that puts a career-interest questionnaire, roadmaps, courses, projects, and a progress tracker in one place.",
     tags: ["Product Discovery", "Onboarding", "Career Growth", "Live Product"],
-    skills: ["Customer Interviews", "Product Discovery", "User Journey Mapping", "Roadmapping & Scoping"],
+    skills: ["User Research", "Product Discovery", "User Journey Mapping", "Roadmapping & Scoping"],
     category: "ux",
     impact: "Live Platform with Personalized Paths",
     demoUrl: "https://path-byte.vercel.app/",
@@ -176,7 +176,7 @@ export const caseStudies = [
     summary:
       "Designed a structured academic communication platform that isolates institutional notices from casual discussion channels, supported by student personas and journey maps.",
     tags: ["UX Design", "Information Architecture", "Case Study", "Student Systems"],
-    skills: ["User Journey Mapping", "Figma & Wireframing", "Customer Interviews", "Acceptance Criteria (Gherkin)"],
+    skills: ["User Journey Mapping", "Figma & Wireframing", "User Research", "Acceptance Criteria (Gherkin)"],
     category: "ux",
     impact: "Concept case study",
     caseStudyUrl: "https://convo-hub-case-study.vercel.app/",
@@ -291,7 +291,7 @@ export const skillCategories = [
     badge: "Discovery & Strategy",
     skills: [
       { name: "Product Discovery", projectIds: ["pathbyte", "convohub"] },
-      { name: "Customer Interviews", projectIds: ["pathbyte", "convohub"] },
+      { name: "User Research", projectIds: ["pathbyte", "convohub"] },
       { name: "PRDs & User Stories", projectIds: ["ai-copilot"] },
       { name: "Feature Prioritization (RICE)", projectIds: ["inventura", "pathbyte"] },
       { name: "Roadmapping & Scoping", projectIds: ["pathbyte", "ai-copilot"] },
