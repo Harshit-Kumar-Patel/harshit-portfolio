@@ -455,5 +455,5 @@ export const contactLinks = [
   { label: "Email", value: "work.harshitpatel@gmail.com", href: "mailto:work.harshitpatel@gmail.com" },
   { label: "Phone", value: "+91 6386226495", href: "tel:+916386226495" },
   { label: "LinkedIn", value: "linkedin.com/in/harshit-patel-900729205", href: "https://www.linkedin.com/in/harshit-patel-900729205/" },
-  { label: "GitHub", value: "github.com/Harhsit-Kumar-Patel", href: "https://github.com/Harhsit-Kumar-Patel" }
+  { label: "GitHub", value: "github.com/Harshit-Kumar-Patel", href: "https://github.com/Harshit-Kumar-Patel" }
 ];

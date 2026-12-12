@@ -20,7 +20,7 @@ const Projects = () => {
         "Defined success metrics focused on documentation efficiency and developer handoff speed",
         "Conducted user research with product managers to validate the automated output formats"
       ],
-      github: "https://github.com/Harhsit-Kumar-Patel",
+      github: "https://github.com/Harshit-Kumar-Patel",
       demo: "https://launch-pad-ai-phi.vercel.app/"
     },
     {
@@ -34,7 +34,7 @@ const Projects = () => {
         "Designed and implemented onboarding, personalized learning journeys, and progress tracking",
         "Successfully scoped the MVP, verified monetization opportunities, and launched live"
       ],
-      github: "https://github.com/Harhsit-Kumar-Patel/PathByte",
+      github: "https://github.com/Harshit-Kumar-Patel/PathByte",
       demo: "https://path-byte.vercel.app/"
     }
   ];

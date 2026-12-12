@@ -34,7 +34,7 @@ const Contact = () => {
 
             <div className="flex gap-3">
               <a
-                href="https://github.com/Harhsit-Kumar-Patel"
+                href="https://github.com/Harshit-Kumar-Patel"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/5 text-stone-100 transition hover:-translate-y-1"

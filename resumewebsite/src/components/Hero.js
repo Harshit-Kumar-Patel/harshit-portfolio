@@ -137,7 +137,7 @@ const Hero = () => {
               <FaLinkedin className="w-6 h-6 text-blue-600" />
             </motion.a>
             <motion.a
-              href="https://github.com/Harhsit-Kumar-Patel"
+              href="https://github.com/Harshit-Kumar-Patel"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 glass dark:glass-dark rounded-full hover:scale-110 transition-transform duration-200"

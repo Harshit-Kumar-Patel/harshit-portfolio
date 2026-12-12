@@ -8,7 +8,7 @@ const projects = [
     description:
       'An AI SaaS workflow that converts meeting transcripts into PRDs, user stories, Jira tickets, and execution plans to streamline documentation.',
     technologies: ['LLM workflow', 'Prompt engineering', 'Jira API integration', 'Product discovery', 'User stories'],
-    github: 'https://github.com/Harhsit-Kumar-Patel',
+    github: 'https://github.com/Harshit-Kumar-Patel',
     demo: 'https://launch-pad-ai-phi.vercel.app/',
     challenge: 'Product managers spend hours manually converting discussion notes into structured requirements and tickets.',
     response: 'Automates document translation, reducing manual writing time by 80% and speeding up developer handoffs.',
@@ -18,7 +18,7 @@ const projects = [
     description:
       'Built and deployed a career guidance platform with structured learning paths, onboarding flows, and progress tracking.',
     technologies: ['Product vision', 'User journey design', 'Execution roadmap', 'Onboarding flows', 'Progress tracking'],
-    github: 'https://github.com/Harhsit-Kumar-Patel/PathByte',
+    github: 'https://github.com/Harshit-Kumar-Patel/PathByte',
     demo: 'https://path-byte.vercel.app/',
     challenge: 'Career growth support is often scattered, generic, and hard to translate into a clear learning path.',
     response: 'PathByte turns career planning into a guided system with structured progression, clearer onboarding, and trackable momentum.',

@@ -180,7 +180,7 @@ export default function CommandPalette({ isOpen, onClose, onViewModeToggle, curr
       category: "Connect",
       icon: FiGithub,
       title: "GitHub Profile",
-      subtitle: "github.com/Harhsit-Kumar-Patel",
+      subtitle: "github.com/Harshit-Kumar-Patel",
       shortcut: "GIT",
       action: () => {
         window.open(contactLinks[3].href, "_blank");

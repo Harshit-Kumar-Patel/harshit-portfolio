@@ -39,7 +39,7 @@ const Contact = () => {
     {
       icon: FiGithub,
       label: "GitHub",
-      link: "https://github.com/Harhsit-Kumar-Patel",
+      link: "https://github.com/Harshit-Kumar-Patel",
       color: "text-gray-800 dark:text-white hover:text-gray-600 dark:hover:text-gray-300"
     }
   ];

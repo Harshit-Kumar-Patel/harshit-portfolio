@@ -53,7 +53,7 @@ const Hero = () => {
 
           <div className="mt-8 flex items-center gap-4">
             <a
-              href="https://github.com/Harhsit-Kumar-Patel"
+              href="https://github.com/Harshit-Kumar-Patel"
               target="_blank"
               rel="noopener noreferrer"
               className="flex h-12 w-12 items-center justify-center rounded-full border border-stone-900/10 bg-white/70 text-stone-700 transition hover:-translate-y-1 hover:text-[var(--accent-deep)]"
