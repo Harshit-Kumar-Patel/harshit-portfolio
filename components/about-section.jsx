@@ -7,11 +7,11 @@ export default function AboutSection() {
   const pillars = [
     {
       title: "Discovery & Problem Framing",
-      desc: "Skilled in conducting deep user interviews to isolate root friction before drafting product specs."
+      desc: "Framing the user problem before drafting product specs."
     },
     {
       title: "AI Fluency & LLM Evaluation",
-      desc: "Hands-on experience in LLM post-training, prompt architecture, model evaluation, and alignment."
+      desc: "Hands-on experience evaluating AI agent findings and AI image outputs."
     },
     {
       title: "Agile Sprint Execution",
@@ -44,13 +44,13 @@ export default function AboutSection() {
             <Reveal delay={100}>
               <div className="os-card space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed text-xs sm:text-sm font-sans font-normal">
                 <p>
-                  I am an <strong className="text-slate-950 dark:text-white font-bold">Associate Product Manager</strong> driven by curiosity, structured thinking, and a passion for turning ambiguous user challenges into shipped, measurable products.
+                  I am an <strong className="text-slate-950 dark:text-white font-bold">Associate Product Manager</strong> driven by curiosity, structured thinking, and a passion for turning ambiguous user challenges into shipped products.
                 </p>
                 <p>
-                  At <strong className="text-slate-950 dark:text-white font-semibold">Dutient.ai</strong>, I collaborate across cross-functional teams to author PRDs, define acceptance criteria, and drive product discovery for B2B AI initiatives. Previously at <strong className="text-slate-950 dark:text-white font-semibold">Ethara AI</strong>, I evaluated LLM outputs and supported supervised fine-tuning workflows, gaining deep technical intuition into prompt sensitivity, factual ground truth, and model alignment.
+                  At <strong className="text-slate-950 dark:text-white font-semibold">Dutient.ai</strong>, I score AI findings for a privacy website scanner, wrote the Data Subject Rights PRD, and define role-based access for Dutro. Previously at <strong className="text-slate-950 dark:text-white font-semibold">Ethara AI</strong>, I scored about 2,000 AI image outputs.
                 </p>
                 <p>
-                  With experience spanning AI evaluation, market research at the <strong className="text-slate-950 dark:text-white font-semibold">Institute for Global Research</strong>, and a technical computer science background, I act as an effective bridge between user needs, business strategy, and engineering execution.
+                  With experience spanning AI evaluation, research at the <strong className="text-slate-950 dark:text-white font-semibold">Institute for Global Research</strong>, and a technical computer science background, I act as an effective bridge between user needs, business strategy, and engineering execution.
                 </p>
                 <p className="text-cyan-800 dark:text-cyan-400 font-mono text-xs pt-3 border-t border-slate-200 dark:border-slate-800">
                   Currently seeking full-time Associate Product Manager / Product Manager roles.

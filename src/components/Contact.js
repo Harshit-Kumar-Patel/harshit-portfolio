@@ -42,7 +42,7 @@ const Contact = () => {
                 <FiGithub className="h-5 w-5" />
               </a>
               <a
-                href="https://www.linkedin.com/in/harshit-patel-900729205/"
+                href="https://www.linkedin.com/in/harshit-patel----/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/5 text-stone-100 transition hover:-translate-y-1"

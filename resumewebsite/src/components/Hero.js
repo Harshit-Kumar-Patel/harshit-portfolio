@@ -127,7 +127,7 @@ const Hero = () => {
             className="flex justify-center space-x-4"
           >
             <motion.a
-              href="https://www.linkedin.com/in/harshit-patel-900729205/"
+              href="https://www.linkedin.com/in/harshit-patel----/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 glass dark:glass-dark rounded-full hover:scale-110 transition-transform duration-200"

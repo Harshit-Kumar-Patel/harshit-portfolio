@@ -167,7 +167,7 @@ export default function CommandPalette({ isOpen, onClose, onViewModeToggle, curr
       category: "Connect",
       icon: FiLinkedin,
       title: "LinkedIn Profile",
-      subtitle: "linkedin.com/in/harshit-patel-900729205",
+      subtitle: "linkedin.com/in/harshit-patel----",
       shortcut: "LINK",
       action: () => {
         window.open(contactLinks[2].href, "_blank");

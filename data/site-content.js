@@ -15,8 +15,8 @@ export const recruiterPillars = [
     badge: "01 / EXECUTION",
     title: "Speed to Execution",
     metric: "0 to 1 Sprints",
-    summary: "Translating customer interviews into developer-ready PRDs, user stories, and Jira tickets with rapid turnaround.",
-    details: "Experienced in scoping tight MVPs, defining clear Gherkin acceptance criteria, and collaborating daily with engineers to unblock sprint delivery.",
+    summary: "Turning user problems into developer-ready PRDs, user stories, and acceptance criteria.",
+    details: "Wrote the PRD for Dutro's Data Subject Rights module and shipped the LaunchPad MVP in 2 months.",
     relatedProjects: ["ai-copilot", "pathbyte"]
   },
   {
@@ -24,17 +24,17 @@ export const recruiterPillars = [
     badge: "02 / TECHNICAL AI",
     title: "AI & LLM Fluency",
     metric: "Eval & Prompt Arch",
-    summary: "Deep intuition in prompt engineering, LLM evaluation, and supervised fine-tuning workflows from hands-on AI work.",
-    details: "Evaluated reasoning quality, factual reliability, and edge-case hallucinations at Ethara AI; architected prompt translation pipelines for Launchpad AI.",
+    summary: "Hands-on evaluation of AI agent findings and AI image outputs.",
+    details: "Scored a privacy website scanner across 13 websites and 13 domains, and about 2,000 image outputs at Ethara AI.",
     relatedProjects: ["ai-copilot", "inventura"]
   },
   {
     id: "discovery",
     badge: "03 / USER-FIRST",
-    title: "Rigorous Discovery",
-    metric: "35+ User Interviews",
-    summary: "Uncovering root pain points and behavioral patterns before jumping to conclusions or designing interfaces.",
-    details: "Conducted extensive qualitative discovery for PathByte and ConvoHub, mapping friction-free onboarding funnels and information architectures.",
+    title: "User-First Thinking",
+    metric: "Problem First",
+    summary: "Starting from a specific user problem before designing screens.",
+    details: "PathByte started from the problem of hunting across many sources for one career roadmap.",
     relatedProjects: ["pathbyte", "convohub"]
   },
   {
@@ -42,8 +42,8 @@ export const recruiterPillars = [
     badge: "04 / STRATEGY",
     title: "Data & Product Judgment",
     metric: "RICE & Impact Scoring",
-    summary: "Balancing quantitative funnel metrics with qualitative feedback and strategic business feasibility.",
-    details: "Ruthlessly prioritizing high-leverage features while cutting low-impact scope to ensure on-time delivery and clear ROI.",
+    summary: "Weighing user value, accuracy risk, cost, and effort.",
+    details: "Kept an AI resume checker out of PathByte because of cost and accuracy risk.",
     relatedProjects: ["inventura", "pathbyte"]
   }
 ];
@@ -53,34 +53,34 @@ export const caseStudies = [
     id: "ai-copilot",
     title: "Launchpad AI",
     subtitle: "AI Product Execution Copilot",
-    headline: "Automating PRDs, user stories, and Jira tickets from unstructured meeting transcripts",
-    problemStatement: "Product managers spend 6-8+ hours every week manually converting discussion transcripts into structured development artifacts.",
+    headline: "Turning meeting transcripts into PRDs, user stories, and execution plans",
+    problemStatement: "Turning meeting discussions into tasks and product documents is manual work, and items get missed.",
     summary:
-      "Designed and scoped an AI workflow that parses raw transcripts into developer-ready PRDs, acceptance criteria, and Jira tickets, reducing documentation cycle time by up to 80%.",
+      "Designed and scoped an AI workflow that parses raw transcripts into draft PRDs, user stories, and execution-readiness reports.",
     tags: ["AI SaaS", "Productivity", "Prompt Engineering", "Workflow Design"],
     skills: ["Prompt Engineering", "PRDs & User Stories", "AI Workflow Architecture", "MVP Definition"],
     category: "ai",
-    impact: "-80% Documentation Overhead",
+    impact: "MVP shipped in 2 months",
     demoUrl: "https://launch-pad-ai-phi.vercel.app/",
     metrics: [
-      { label: "Time Saved", value: "-80%", note: "Reduction in PRD drafting time" },
+      { label: "MVP", value: "2 months", note: "From start to working demo" },
       { label: "Domain", value: "AI SaaS", note: "Workflow automation" },
-      { label: "Deliverable", value: "Jira & PRDs", note: "Direct engineering export" }
+      { label: "Deliverable", value: "PRDs & stories", note: "Drafts for review" }
     ],
     overview:
-      "Launchpad AI is an intelligent workflow tool engineered to eliminate PM documentation drag by translating free-form customer interviews and team debates into structured engineering deliverables.",
+      "Launchpad AI is an intelligent workflow tool engineered to eliminate PM documentation drag by translating meeting discussions and team debates into structured product documents.",
     problem:
-      "Documentation is an essential but time-draining phase in product execution. PMs frequently face handoff delays because summarizing alignment meetings into rigorous PRDs and Jira stories creates administrative bottlenecks.",
+      "Documentation is an essential but time-draining phase in product execution. PMs frequently face handoff delays because summarizing alignment meetings into PRDs and stories takes time.",
     usersAffected:
       "Product Managers, Associate PMs, Scrum Masters, and Technical Founders managing sprint pipelines.",
     keyInsight:
       "Meeting dialogues follow predictable requirement patterns when parsed through multi-stage prompting: intent extraction -> constraint isolation -> acceptance criteria mapping.",
     goalSuccessMetric:
-      "Deliver a frictionless pipeline producing high-fidelity draft PRDs and Jira exports requiring minimal human edits prior to dev handoff.",
+      "Deliver a frictionless pipeline producing draft PRDs and user stories that need few human edits before developer handoff.",
     approach: [
-      "Mapped PM lifecycle discovery-to-handoff bottlenecks through user interviews.",
+      "Mapped the PM path from meeting to developer handoff.",
       "Engineered structured prompt templates with role-specific constraints.",
-      "Designed a clean preview interface with one-click export to markdown and Jira CSVs."
+      "Designed a preview interface for reviewing drafts before use."
     ],
     researchAssumptions: [
       "PMs prefer high-quality draft starting points they can tweak over rigid end-to-end automation.",
@@ -93,7 +93,7 @@ export const caseStudies = [
     proposedSolution: [
       "Multi-stage LLM parsing pipeline designed for product requirements.",
       "Standardized markdown PRD output with clear problem statement, user flows, and edge cases.",
-      "Bulk export formatted for direct Jira / Linear import."
+      "Planned next step: Jira and Slack integration."
     ],
     whyThisSolution:
       "It leverages LLMs for synthesis and extraction while keeping strategic judgment and final approval firmly in the hands of the PM.",
@@ -102,8 +102,8 @@ export const caseStudies = [
       "Higher consistency in sprint documentation quality across teams."
     ],
     risksTradeoffs: [
-      "Hallucination risks mitigated through required PM review gates before export.",
-      "Varying transcript audio quality handled via preprocessing filters."
+      "Hallucination risk: drafts need PM review before use.",
+      "Audio input and speaker identification are not supported yet."
     ],
     whatILearned:
       "AI tools thrive when positioned as high-velocity accelerators that enhance human PM judgment rather than black-box replacements."
@@ -115,7 +115,7 @@ export const caseStudies = [
     headline: "A roadmap-first guidance platform reducing student decision fatigue and learning fragmentation",
     problemStatement: "Students and early-career switchers face extreme learning fragmentation and decision fatigue trying to assemble unstructured tutorials into career paths.",
     summary:
-      "Built and launched a sequential learning roadmap platform that simplifies career exploration, validated through customer discovery interviews and structured user onboarding.",
+      "Built and launched a roadmap platform that puts a career-interest questionnaire, roadmaps, courses, projects, and a progress tracker in one place.",
     tags: ["Product Discovery", "Onboarding", "Career Growth", "Live Product"],
     skills: ["Customer Interviews", "Product Discovery", "User Journey Mapping", "Roadmapping & Scoping"],
     category: "ux",
@@ -123,7 +123,7 @@ export const caseStudies = [
     demoUrl: "https://path-byte.vercel.app/",
     caseStudyUrl: "https://path-byte-case-study.vercel.app/",
     metrics: [
-      { label: "Status", value: "Live", note: "Deployed & actively used" },
+      { label: "Sign-ups", value: "About 50", note: "Batchmates" },
       { label: "Key Lever", value: "Roadmaps", note: "Step-by-step curated paths" },
       { label: "Target", value: "Zero Drift", note: "Combats decision fatigue" }
     ],
@@ -138,8 +138,8 @@ export const caseStudies = [
     goalSuccessMetric:
       "Achieve high onboarding completion rates and sustained weekly streak retention by turning curriculum paths into actionable micro-tasks.",
     approach: [
-      "Conducted 20+ user discovery interviews with engineering students to identify learning friction.",
-      "Designed an onboarding quiz that maps existing skill level to recommended milestones.",
+      "Started from the difficulty of searching many sources for one career roadmap.",
+      "Designed a questionnaire that helps a learner identify a career domain.",
       "Scoped MVP feature set around visual roadmap tracking and resource curation."
     ],
     researchAssumptions: [
@@ -158,8 +158,8 @@ export const caseStudies = [
     whyThisSolution:
       "Directly resolves paralysis by analysis and gives learners clarity on what exact step to tackle next.",
     expectedImpact: [
-      "Significantly improved syllabus completion rates.",
-      "High positive qualitative feedback regarding ease of navigation and reduced anxiety."
+      "Higher roadmap completion (target, not yet measured).",
+      "Repeat use: early sign-ups did not return, which is the next problem to solve."
     ],
     risksTradeoffs: [
       "Balancing path depth with simplicity required aggressive curation of external resources."
@@ -174,16 +174,16 @@ export const caseStudies = [
     headline: "Separating critical institutional announcements from peer chat noise to eliminate signal loss",
     problemStatement: "Urgent academic notices and deadlines get buried inside cluttered instant-messaging groups, leading to missed assignments and information loss.",
     summary:
-      "Designed a structured academic communication platform that isolates institutional notices from casual discussion channels, backed by student personas and usability testing.",
+      "Designed a structured academic communication platform that isolates institutional notices from casual discussion channels, supported by student personas and journey maps.",
     tags: ["UX Design", "Information Architecture", "Case Study", "Student Systems"],
     skills: ["User Journey Mapping", "Figma & Wireframing", "Customer Interviews", "Acceptance Criteria (Gherkin)"],
     category: "ux",
-    impact: "Zero Signal Loss Broadcast Hierarchy",
+    impact: "Concept case study",
     caseStudyUrl: "https://convo-hub-case-study.vercel.app/",
     metrics: [
       { label: "Problem", value: "Signal Loss", note: "Urgent notices lost in chats" },
       { label: "Solution", value: "Channel Split", note: "Priority broadcasts vs peer talk" },
-      { label: "Usability", value: "Streamlined", note: "Validated via user journey maps" }
+      { label: "Usability", value: "Streamlined", note: "Concept, not yet tested" }
     ],
     overview:
       "ConvoHub is a communication system case study focused on organizing high-stakes academic broadcasting and peer discussion into distinct information tiers.",
@@ -196,9 +196,9 @@ export const caseStudies = [
     goalSuccessMetric:
       "Zero missed administrative deadlines and reduced time-to-find for critical documents across student cohorts.",
     approach: [
-      "Conducted 15+ student and representative interviews to map communication breakdowns.",
+      "Mapped where notices get lost in student chat groups.",
       "Constructed detailed user personas and journey maps for both faculty and student flows.",
-      "Built wireframes and interactive prototypes separating broadcast streams from topic boards."
+      "Sketched flows separating broadcast streams from topic boards."
     ],
     researchAssumptions: [
       "Students check mobile-first and need visual priority tags (Critical, Academic, Event).",
@@ -216,7 +216,7 @@ export const caseStudies = [
     whyThisSolution:
       "Restores trust in digital notices by establishing a noise-free, verified channel for institutional updates.",
     expectedImpact: [
-      "90%+ reduction in 'did you see that notice?' confusion among student groups.",
+      "Fewer missed notices (hypothesis, not yet tested).",
       "Instant lookup for historical notices and files."
     ],
     risksTradeoffs: [
@@ -236,7 +236,7 @@ export const caseStudies = [
     tags: ["Product Strategy", "SMB Tools", "AI Forecasting", "Offline-First"],
     skills: ["Feature Prioritization (RICE)", "AI Workflow Architecture", "MVP Definition", "Competitive Intelligence"],
     category: "ai",
-    impact: "Predictive Restock for Local Retailers",
+    impact: "Concept case study",
     caseStudyUrl: "https://inventura-case-study.vercel.app/",
     metrics: [
       { label: "AI Feature", value: "Forecasting", note: "Predictive order quantities" },
@@ -254,9 +254,9 @@ export const caseStudies = [
     goalSuccessMetric:
       "Empower retailers to complete stock counts in under 3 minutes daily while reducing stockout incidents by over 30%.",
     approach: [
-      "Researched daily operational routines of small retail shopkeepers.",
+      "Outlined the daily routine of a small retail shopkeeper.",
       "Designed a lightweight offline-first sync mechanism using local device storage.",
-      "Integrated lightweight predictive algorithms to estimate reorder dates from sales velocity."
+      "Proposed estimating reorder dates from sales velocity."
     ],
     researchAssumptions: [
       "Users require high-contrast, simple tap-based entry optimized for single-handed mobile use.",
@@ -309,7 +309,6 @@ export const skillCategories = [
       { name: "AI Workflow Architecture", projectIds: ["ai-copilot", "inventura"] },
       { name: "Large Language Models (LLMs)", projectIds: ["ai-copilot"] },
       { name: "API Integrations", projectIds: ["ai-copilot"] },
-      { name: "Data Pipelines & SQL", projectIds: ["inventura"] },
       { name: "Vercel & Supabase", projectIds: ["ai-copilot", "pathbyte"] },
       { name: "Git & GitHub", projectIds: ["ai-copilot", "pathbyte"] }
     ]
@@ -389,14 +388,15 @@ export const expSpecs = [
     status: "CURRENT ROLE",
     statusColor: "bg-emerald-50 text-emerald-800 border-emerald-200",
     location: "Remote",
-    focus: "PRDs, User Research, Scrum Sprints, B2B AI",
-    summary: "Driving cross-functional product discovery, PRD drafting, sprint planning, and roadmap tracking for B2B AI features.",
+    focus: "AI Evaluation, PRDs, Access Control, Data Privacy",
+    summary: "AI evaluation and product work on Dutro, a privacy-compliance SaaS.",
     bullets: [
-      "Driving product discovery, requirements definition, and execution across engineering and design teams.",
-      "Authoring PRDs, user stories, acceptance criteria, and feature briefs for AI-driven B2B product initiatives.",
-      "Conducting user research, usability evaluations, and competitive intelligence to identify high-leverage product opportunities.",
-      "Leading backlog refinement, sprint planning, and roadmap tracking to ensure predictable and timely delivery.",
-      "Collaborating on GTM positioning, customer onboarding funnels, and feature adoption metrics."
+      "Website privacy scanner (Baseline Universal Advisor): scored findings across 13 websites and 13 domains with a law-background reviewer; accuracy of reported findings rose from ~65% to ~90% as the team revised prompts.",
+      "Compared domain scores between prompt versions to isolate fixes that broke other domains, such as a drop from 100% to 75%.",
+      "Wrote the Control Mapping Agent evaluation method using true positives, false positives, false negatives and Jaccard similarity.",
+      "Wrote the PRD for the Data Subject Rights module, now live, and contributed to ideation and prototyping.",
+      "Defining view, edit and approval permissions across 8 user roles.",
+      "Building a front-end Dutro prototype with mock data for engineering handoff."
     ]
   },
   {
@@ -408,12 +408,10 @@ export const expSpecs = [
     status: "COMPLETED",
     statusColor: "bg-slate-100 text-slate-700 border-slate-200",
     location: "Hybrid",
-    focus: "Model Eval, SFT Alignment, Prompt Architecture",
-    summary: "Evaluated LLM outputs for reasoning quality, factual reliability, and instruction following while supporting supervised fine-tuning workflows.",
+    focus: "AI Output Evaluation",
+    summary: "Scored about 2,000 AI image outputs.",
     bullets: [
-      "Evaluated large language model outputs for logical reasoning, factual ground truth, and strict instruction following.",
-      "Supported supervised fine-tuning (SFT) workflows and curated specialized datasets to improve model alignment.",
-      "Conducted prompt engineering benchmarks to enhance response consistency across edge cases and multi-turn dialogues."
+      "Scored about 2,000 AI image outputs (20 a day) on visual quality, prompt preservation, request completion and artifacts such as unrequested edits or extra fingers."
     ]
   },
   {
@@ -425,12 +423,10 @@ export const expSpecs = [
     status: "COMPLETED",
     statusColor: "bg-slate-100 text-slate-700 border-slate-200",
     location: "Remote",
-    focus: "Market Research, EdTech PM, Qualitative Discovery",
-    summary: "Conducted qualitative and quantitative discovery for AI/EdTech initiatives, translating user insights into product roadmap recommendations.",
+    focus: "Research Papers, Fintech",
+    summary: "Product research for a fintech project.",
     bullets: [
-      "Led market research and customer discovery for emerging AI and EdTech educational initiatives.",
-      "Identified critical user pain points through structured qualitative interviews and secondary market analysis.",
-      "Synthesized research findings into actionable product feature recommendations directly informing the roadmap."
+      "Reviewed research papers for their relevance to a fintech product."
     ]
   },
   {
@@ -438,15 +434,15 @@ export const expSpecs = [
     code: "EXP-04",
     role: "Computer Science Faculty",
     company: "Sant Sai Shikshan Sansthan",
-    period: "Jul 2025",
+    period: "Jul 2025 (2 weeks)",
     status: "COMPLETED",
     statusColor: "bg-slate-100 text-slate-700 border-slate-200",
     location: "On-site",
-    focus: "Technical Instruction & Programming Labs",
-    summary: "Delivered hands-on computer science instruction and practical coding labs, fostering technical problem-solving among students.",
+    focus: "Computer Science Teaching, 2 Weeks",
+    summary: "Taught computer science to classes 4 to 11.",
     bullets: [
-      "Delivered structured, application-oriented Computer Science instruction and programming lab sessions.",
-      "Designed engaging technical curricula to foster algorithmic thinking and practical coding fundamentals."
+      "Ran Excel, PowerPoint and Word practicals for junior classes.",
+      "Taught class 11 about AI algorithms, AI-assisted coding and changing software careers."
     ]
   }
 ];
@@ -454,6 +450,6 @@ export const expSpecs = [
 export const contactLinks = [
   { label: "Email", value: "work.harshitpatel@gmail.com", href: "mailto:work.harshitpatel@gmail.com" },
   { label: "Phone", value: "+91 6386226495", href: "tel:+916386226495" },
-  { label: "LinkedIn", value: "linkedin.com/in/harshit-patel-900729205", href: "https://www.linkedin.com/in/harshit-patel-900729205/" },
+  { label: "LinkedIn", value: "linkedin.com/in/harshit-patel----", href: "https://www.linkedin.com/in/harshit-patel----/" },
   { label: "GitHub", value: "github.com/Harshit-Kumar-Patel", href: "https://github.com/Harshit-Kumar-Patel" }
 ];

@@ -274,7 +274,7 @@ export default function AiPrdSandbox() {
 
                 <div className="mt-4 pt-2 border-t border-slate-200 dark:border-slate-800/80 flex items-center justify-between text-[10px] text-slate-500">
                   <span className="text-emerald-700 dark:text-emerald-400 flex items-center gap-1 font-bold">
-                    <FiCheckCircle className="h-3 w-3" /> Ready for Jira / Linear Export
+                    <FiCheckCircle className="h-3 w-3" /> Sample output (Jira export not built)
                   </span>
                   <span>v2.1 Parser Active</span>
                 </div>

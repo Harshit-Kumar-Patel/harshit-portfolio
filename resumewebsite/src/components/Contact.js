@@ -33,7 +33,7 @@ const Contact = () => {
     {
       icon: FiLinkedin,
       label: "LinkedIn",
-      link: "https://www.linkedin.com/in/harshit-patel-900729205/",
+      link: "https://www.linkedin.com/in/harshit-patel----/",
       color: "text-blue-600 hover:text-blue-700"
     },
     {

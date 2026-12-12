@@ -22,7 +22,7 @@ import Reveal from "./ui/reveal";
 
 const detailSections = [
   { key: "overview", label: "Executive Overview", icon: FiCompass },
-  { key: "problem", label: "Problem Space & Validation", icon: FiTarget },
+  { key: "problem", label: "Problem Space", icon: FiTarget },
   { key: "usersAffected", label: "Target Personas", icon: FiLayers },
   { key: "keyInsight", label: "Core Product Insight", icon: FiZap },
   { key: "goalSuccessMetric", label: "North Star Success Metrics", icon: FiBarChart2 },
@@ -30,7 +30,7 @@ const detailSections = [
   { key: "prioritizationLogic", label: "Prioritization Logic (RICE)", icon: FiSliders },
   { key: "proposedSolution", label: "Solution & Architecture", icon: FiCpu },
   { key: "whyThisSolution", label: "Strategic Rationale", icon: FiCheckCircle },
-  { key: "expectedImpact", label: "Quantifiable Impact", icon: FiBarChart2 },
+  { key: "expectedImpact", label: "Expected Impact", icon: FiBarChart2 },
   { key: "risksTradeoffs", label: "Risks & Mitigations", icon: FiTarget },
   { key: "whatILearned", label: "Retrospective", icon: FiCompass }
 ];

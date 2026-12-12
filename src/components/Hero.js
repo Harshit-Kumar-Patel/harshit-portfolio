@@ -61,7 +61,7 @@ const Hero = () => {
               <FiGithub className="h-5 w-5" />
             </a>
             <a
-              href="https://www.linkedin.com/in/harshit-patel-900729205/"
+              href="https://www.linkedin.com/in/harshit-patel----/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex h-12 w-12 items-center justify-center rounded-full border border-stone-900/10 bg-white/70 text-stone-700 transition hover:-translate-y-1 hover:text-[var(--accent-deep)]"
