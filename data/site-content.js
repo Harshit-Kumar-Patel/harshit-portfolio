@@ -407,7 +407,7 @@ export const expSpecs = [
     period: "Feb 2026 - Jun 2026",
     status: "COMPLETED",
     statusColor: "bg-slate-100 text-slate-700 border-slate-200",
-    location: "Hybrid",
+    location: "Remote",
     focus: "AI Output Evaluation",
     summary: "Scored about 2,000 AI image outputs.",
     bullets: [
