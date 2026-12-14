@@ -19,7 +19,7 @@ export default function HeroSection({ viewMode, onViewModeToggle }) {
   const telemetry = [
     { label: "Role Target", value: "Associate Product Manager" },
     { label: "AI Post-Training", value: "LLM Eval & Alignment" },
-    { label: "Discovery Speed", value: "Customer &rarr; PRD Sprints" },
+    { label: "Discovery Speed", value: "Customer → PRD Sprints" },
     { label: "Status", value: "Available Immediately" }
   ];
 
